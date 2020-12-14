@@ -1,0 +1,4 @@
+desc=Layer containing recipes for OpenJDK and other open source Java-
+related components
+section=-Yocto Metadata Layers - Other Layers
+hide=0
